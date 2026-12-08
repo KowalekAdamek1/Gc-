@@ -1,0 +1,9 @@
+settings:
+  currency-symbol-pln: "PLN"
+  currency-symbol-vpln: "vPLN"
+  starting-pln: 0.0
+  starting-vpln: 0.0
+wallet:
+  title: "&0&lGENCASH &8» &6Portfel"
+  size: 27
+  filler: BLACK_STAINED_GLASS_PANE

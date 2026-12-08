@@ -1,0 +1,16 @@
+name: GenCash
+version: 0.1.0-alpha
+main: pl.gencash.GenCashPlugin
+api-version: '1.21'
+author: GenCash
+commands:
+  portfel:
+    description: Otwiera portfel GenCash
+    usage: /portfel
+  gencash:
+    description: Administracja GenCash
+    usage: /gencash <reload|set|add>
+    permission: gencash.admin
+permissions:
+  gencash.admin:
+    default: op
